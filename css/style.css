@@ -264,7 +264,7 @@ img{ max-width: 100%; display:block; }
   box-shadow: 0 4px 12px rgba(0,0,0,0.08);
 }
 
-.location-icon{ font-size: 14px; line-height: 1; }
+.hero .location-icon, .hero .point-icon { display:block; flex:none; }
 
 .lead{
   color: var(--muted);
