@@ -3,8 +3,8 @@
 > TapiClean oferă servicii profesionale de curățare a tapițeriei
 > la domiciliu în Brașov și localitățile din împrejurimi.
 > Serviciile includ curățarea canapelelor, colțarelor, saltelelor,
-> scaunelor, fotoliilor și draperiilor, extracția apei din
-> tapițerie și uscarea asistată.
+> scaunelor, fotoliilor, tapițeriei auto și draperiilor, precum și
+> uscarea asistată a tapițeriei.
 
 TapiClean este o afacere locală specializată în curățarea,
 întreținerea și igienizarea suprafețelor textile.
@@ -36,13 +36,9 @@ Moneda: RON
 
 - [Curățare scaune și fotolii în Brașov](https://tapiclean.ro/servicii/curatare-scaune-fotolii): Curățarea scaunelor tapițate, scaunelor de dining, fotoliilor și materialelor sensibile. Tratarea petelor de alimente, băuturi și murdărie acumulată prin utilizare.
 
-- [Curățare draperii în Brașov – solicită informații](https://tapiclean.ro/contact): Contact pentru evaluarea materialului, disponibilitatea serviciului și estimarea costului curățării draperiilor.
+- [Curățare interior auto în Brașov](https://tapiclean.ro/servicii/curatare-interior-auto): Curățarea scaunelor, banchetei, mochetelor și portbagajului, cu tratarea petelor și a mirosurilor în funcție de material.
 
-<!-- URL de activat după publicarea paginii de serviciu:
-- [Curățare profesională draperii în Brașov](https://tapiclean.ro/servicii/curatare-draperii): Curățarea draperiilor prin metode adaptate compoziției textile, construcției materialului și instrucțiunilor de întreținere.
--->
-
-- [Urgențe și extracție apă din tapițerie](https://tapiclean.ro/servicii/urgente): Intervenții pentru canapele, saltele și tapițerii afectate de scurgeri accidentale, infiltrații sau acumulări de apă. Extracția apei și recomandări pentru reducerea umidității.
+- [Curățare draperii în Brașov](https://tapiclean.ro/servicii/curatare-draperii): Curățare la domiciliu direct pe galerie, fără demontare, cu uscare asistată de ventilator profesional. Draperiile sintetice costă 30 lei/m², iar pentru cele naturale se face o ofertă. Pentru viscoză și amestecuri, tariful se confirmă după verificarea compoziției. Perdelele se demontează și se spală separat la sediu.
 
 - [Uscarea profesională a tapițeriei](https://tapiclean.ro/servicii/uscarea-tapiteriei): Serviciu suplimentar de uscare asistată cu ventilatoare profesionale. Opțiuni de uscare Express și Completă, în funcție de necesități.
 
@@ -72,10 +68,6 @@ material și de situația întâlnită:
 - [Curățare canapele în Brașov – ce trebuie să știi înainte să alegi o firmă](https://tapiclean.ro/blog/curatare-canapele-brasov-ce-trebuie-sa-stii): Comparație între metodele de curățare, echipamente, criterii de selecție, factori care influențează prețul și întrebări utile înaintea programării.
 
 - [De ce să alegi curățarea la domiciliu în Brașov](https://tapiclean.ro/blog/de-ce-sa-alegi-curatarea-la-domiciliu-in-brasov): Prezintă avantajele curățării mobilierului fără transport, adaptarea intervenției la material și situațiile în care este recomandată curățarea profesională.
-
-<!-- URL de activat după publicarea articolului:
-- [De ce este important să cureți draperiile și cât de des trebuie făcut acest lucru?](https://tapiclean.ro/blog/importanta-curatarii-draperiilor): Ghid despre acumularea prafului, polenului și mirosurilor în draperii, frecvența curățării, materialele sensibile și alegerea metodei potrivite de întreținere.
--->
 
 ## Studii de caz și experiență practică
 
