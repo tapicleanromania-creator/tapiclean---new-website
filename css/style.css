@@ -2015,3 +2015,45 @@ img{ max-width: 100%; display:block; }
 @media (max-width: 920px) {
   .reviews { grid-template-columns: 1fr; }
 }
+
+/* Fotografii comune pentru serviciile de pe pagina principală și tarife */
+.tc-photos {gap:20px;align-items:stretch}
+.tc-photos .service-card {display:flex;flex-direction:column;min-width:0;overflow:hidden;padding:0;border:1px solid #d6e2eb;border-radius:17px;box-shadow:0 6px 22px #0a2e5c09}
+.tc-photos .tc-image {display:block;overflow:hidden;aspect-ratio:718/354;width:100%;background:#eee9e1}
+.tc-photos .tc-image img {width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.tc-photos .tc-content {display:flex;flex-direction:column;flex:1;padding:20px 23px 21px}
+.tc-photos .service-card h3 {font-size:clamp(19px,1.52vw,22px);line-height:1.26;letter-spacing:-.025em;font-weight:750}
+.tc-photos .service-card p {font-size:16px;line-height:1.52;color:#263e54;margin:10px 0 20px}
+.tc-photos .service-link {color:#065697;margin-top:auto;font-size:16px;font-weight:650;align-self:flex-start}
+.tc-photos .service-card:hover {transform:none}
+.tc-photos .service-card:hover .service-link {color:#004c86}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ .tc-photos .service-card:hover {transform:translateY(-3px);box-shadow:0 12px 30px #0a2e5c1a}
+ .tc-photos .service-card:hover img,.tc-photos .service-card:focus-visible img {transform:scale(1.045)}
+}
+@media(max-width:760px){.tc-photos{gap:16px}.tc-photos .tc-content{padding:18px 19px}}
+@media(prefers-reduced-motion:reduce){.tc-photos *{transition:none!important;transform:none!important}}
+
+#servicii{scroll-margin-top:85px}
+
+.tc-photos .tc-canapele img {scale:1.33;transform-origin:51% 61%;filter:saturate(.75) brightness(1.055) contrast(1.03) sepia(.06)}
+.tc-photos .tc-saltele img {object-position:center 38%;filter:sepia(2.5%)}
+.tc-photos .tc-draperii img {object-position:center 76%}
+.tc-photos .tc-uscare img {object-position:center 55%;filter:sepia(2.5%)}
+.pricing-grid.tc-photos .pricing-card {
+  min-width:0;
+  overflow:hidden;
+  background:#fff;
+  border-radius:17px;
+}
+.pricing-grid.tc-photos .tc-image {
+  width:calc(100% + 40px);
+  margin:-20px -20px 6px;
+  flex:none;
+}
+.pricing-grid.tc-photos .pricing-top p {margin:5px 0 0;line-height:1.45}
+.pricing-grid.tc-photos h3 {font-size:clamp(19px,1.52vw,22px);line-height:1.26;letter-spacing:-.025em;font-weight:750}
+.pricing-grid.tc-photos .pricing-price {overflow-wrap:anywhere}
+@media (hover:hover) and (prefers-reduced-motion:no-preference) {
+  .tc-photos .pricing-card:hover img {transform:scale(1.045)}
+}
