@@ -228,6 +228,17 @@ img{ max-width: 100%; display:block; }
   display: block;
 }
 
+.hero-media img.tc-portrait {
+  object-position: 50% 57%;
+}
+
+@media (max-width: 1000px) {
+  .hero-media img.tc-portrait {
+    max-width: 550px;
+    margin: auto;
+  }
+}
+
 /* Hero title */
 .hero h1{
   font-size: 44px;
